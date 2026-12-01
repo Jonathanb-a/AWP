@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechServices | Servicios tecnologicos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
+            <div class="marca"> 
+                <img src="img/logo.svg" alt="Logotipo" class="logo">
+                <div>
+                    <h1>TechServices</h1>
+                    <p>Soluciones tecnologicas para todos.</p>
+                </div>
+            </div>
+            <nav class="menu">
+                <a href="#inicio">inicio</a>
+                <a href="#servicios">servicios</a>
+                <a href="#contacto">contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="contenedor hero-contenido">
+                <div class="hero-texto">
+                    <span class="etiqueta">Servicios tecnologicos</span>
+                    <h2>Tecnologia sencilla para pequeñas empresas</h2>
+                    <p>se ofrecen servicio de mantenimiento y soporte a negocios y empresas</p>
+                    <a href="#servicios" class="boton boton-principal">Conocer servicios</a>
+                </div>
+                <div class="hero-imagen">
+                    <div class="tarjeta-destacada">
+                        <i class="fa-solid fa-laptop-code icono-grande"></i>
+                        <h3>soluciones digitales</h3>
+                        <p>Atencion, soporte y desarrollo de soluciones tecnologicas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="seccion">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <span>Nuestros servicios</span>
+                    <h2>como podemos ayudarte?</h2>
+                    <p>Se brindan diferentes soluciones de acuerdo a las necesidades tecnologicas del cliente.</p>
+                </div>
+                <div class="servicios-grid">
+                    <article class="tarjeta-servicio">
+                        <div class="icono-servicio">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3>Mantenimiento</h3>
+                        <p>Mantenimiento preventivo y correctivo para equipos de computo.</p>
+                        <ul>
+                            <li>Limpieza de equipos.</li>
+                            <li>Optimizacion del sistema.</li>
+                            <li>revision de componentes.</li>
+                        </ul>
+                    </article>
+                    <article class="tarjeta-servicio">
+                        <div class="icono-servicio">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Desarrollo web</h3>
+                        <p>creacion de sitios y sistemas web adaptados a diferentes dispositivos.</p>
+                        <ul>
+                            <li>sitios responsivos</li>
+                            <li>sistemas administraivos</li>
+                            <li>interfaces amigables</li>
+                        </ul>
+                    </article>
+                    <article class="tarjeta-servicio">
+                        <div class="icono-servicio">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <h3>soporte tecnico</h3>
+                        <p>asistencia tecnica para resolver problemas comunes de hardware y software</p>
+                        <ul>
+                            <li>configiracion de equipos</li>
+                            <li>instalacion de software</li>
+                            <li>asesoria tecnologica</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion seccion-secundaria">
+            <div class="contenedor">
+                <div class="informacion-grid">
+                    <div>
+                        <span class="etiqueta">aplicacion web</span>
+                        <h2>un proyecto preparado para evolucionar</h2>
+                        <p>esta aplicacion funciona con html,css y ns para evolucionar a pwa</p>
+                    </div>
+                    <div class="panel-caracteristicas">
+                        <div class="caracteristica">
+                            <span><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <strong>responsive</strong>
+                                <p>se adapta a diferentes tamaños de pantalla</p>
+                            </div>
+                        </div>
+                        <div class="caracteristica">
+                            <span><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <strong>multiplataforma</strong>
+                                <p>puede ejecutarse desde diferentes navegadores</p>
+                            </div>
+                        </div>
+                        <div class="caracteristica">
+                            <span><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <strong>evolucion a PWA</strong>
+                                <p>su estructura permite migrar una web a pwa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion">
+            <div class="contenedor">
+                <div class="contacto">
+                    <div>
+                        <span class="etiqueta">contacto</span>
+                        <h2>necesitas ayuda?</h2>
+                        <p>solicita informacion de nuestro servicios.</p>
+                    </div>
+                    <div>
+                        <button type="button" id="btnContacto" class="boton boton-principal">
+                            <i class="fa-solid fa-envelope"></i>
+                            solicitar informacion
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <p>TechServices</p>
+            <p id="anio"></p>
+        </div>
+    </footer>
+
+    <div id="modalContacto" class="modal">
+        <div class="modal-contenido">
+            <button type="button" id="cerrarModal" class="cerrar-modal" aria-label="cerrar">&times;</button>
+            <div class="modal-icono">
+                <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <h2>solicitud de informacion</h2>
+            <p>gracias por tu interes en nuestros servicios</p>
+            <button type="button" id="aceptarModal" class="boton boton-principal">
+                <i class="fa-solid fa-check"></i>aceptar
+            </button>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

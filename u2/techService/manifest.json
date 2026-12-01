@@ -1,0 +1,24 @@
+{
+  "name": "TechServices App",
+  "short_name": "TechServices",
+  "description": "PWA de la empresa TechServices para pymes",
+  "theme_color": "#175cd3",
+  "background_color": "#d40cbc",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "./",
+  "start_url": "./",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
