@@ -1,4 +1,4 @@
-const CACHE_NAME = "techservices-v1";
+const CACHE_NAME = "techservices-v2";
 const RUNTIME_CACHE = "techservices-runtime-v1";
 
 const APP_SHELL = [

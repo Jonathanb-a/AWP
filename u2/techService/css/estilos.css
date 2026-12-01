@@ -135,6 +135,10 @@ a {
     transition: 0.2s;
 }
 
+.boton[hidden] {
+    display: none;
+}
+
 .boton-principal {
     background-color: #175cd3;
     color: white;
