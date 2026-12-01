@@ -47,7 +47,7 @@ if (anio) {
 if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
         navigator.serviceWorker
-            .register("./service-worker.js")
+            .register("./services-worker.js")
             .then(function (registro) {
                 console.log("Service Worker registrado correctamente.", registro.scope);
             })
@@ -60,8 +60,8 @@ if ("serviceWorker" in navigator) {
 }
 
 //instalacion de la pwa
-const btnInstalar = document.getElementById(btnInstalar);
-const estadoInstalacion = document.getElementById(estadoInstalacion);
+const btnInstalar = document.getElementById("btnInstalar");
+const estadoInstalacion = document.getElementById("estadoInstalacion");
 let eventoInstalacion = null;
 
 window.addEventListener("beforeinstallprompt", function (evento){
@@ -82,14 +82,14 @@ if (btnInstalar){
         }
         eventoInstalacion.prompt();
 
-        const resultado = await estadoInstalacion.userChoice;
+        const resultado = await eventoInstalacion.userChoice;
 
         if (estadoInstalacion) {
-            estadoInstalacion.textContent = resultado.outcome === "accpeted"
+            estadoInstalacion.textContent = resultado.outcome === "accepted"
             ? "instalacion aceptada."
             : "instalacion cancelada.";
         }
-        estadoInstalacion = null;
+        eventoInstalacion = null;
         btnInstalar.hidden = true;
     });
 }
